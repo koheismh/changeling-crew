@@ -89,3 +89,9 @@ The current working tree shows the `f52cf21` version. The earlier version stays 
 - A reviewer comment is advice. It is not a gate.
 - The reviewer cannot authenticate gate results. A forged or edited report with an unchanged `packDigest` is not detectable here. Trust comes from the human `approve` command in Changeling Kit, which reruns all gates.
 - `review.md` is advice. It is never an approval.
+
+## License
+
+The code, agent, skill and documentation in this repository are released under the MIT License. See LICENSE.
+
+The license covers this project's own work only. Third-party source material keeps its original rights and terms. This includes the IRS publication text quoted in the S5 fixtures under examples/s5/. The MIT License does not relicense it.
